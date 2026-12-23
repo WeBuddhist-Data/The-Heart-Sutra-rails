@@ -15,7 +15,10 @@
               "state": {
                 "file": "1-SOURCES/Commentaries/༄༅། །ཤེས་རབ་སྙིང་པོའི་རྣམ་བཤད་ཡང་དག་ལྟ་བའི་མིག་ཅེས་བྱ་བ་བཞུགས་སོ།.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "༄༅། །ཤེས་རབ་སྙིང་པོའི་རྣམ་བཤད་ཡང་དག་ལྟ་བའི་མིག་ཅེས་བྱ་བ་བཞུགས་སོ།"
